@@ -1,0 +1,82 @@
+<html>
+
+<head>
+    <style>
+        table {
+            border-collapse: collapse;
+            border: 1px solid #000;
+        }
+
+        td {
+            width: 50px;
+            height: 50px;
+            border: 1px solid #000;
+            text-align: center;
+            vertical-align: center;
+            font-family: monospace;
+            font-size: 18 px;
+            position: relative;
+        }
+
+        .pixel-index {
+            font-size: 10px;
+            display: inline-block;
+            position: absolute;
+            top: 2px;
+            right: 2px;
+            color: #999;
+        }
+
+        td.pixel {
+            width: 4px;
+            height: 4px;
+            border: 0;
+        }
+
+        h3 {
+            text-align: center;
+            color: #ccc;
+;
+        }
+
+        #fireCanvas {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+
+        }
+
+        #signature {
+            position: fixed;
+            bottom: 10px;
+            width: 100%;
+            text-align: center;
+            font-family: monospace;
+            color: #ccc;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+
+
+<body>
+    <h3>Fire Doom</h3>
+     <div id="fireCanvas"></div>
+    <script src="fire.js"></script>
+    <div id="signature">Criado por Igor Félix</div>
+  
+</body>
+
+</html>
